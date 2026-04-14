@@ -1,0 +1,2 @@
+# Midterm1_Titanic_Survival_Prediction
+Титаник жолаушылардың аман қалу жылдамдығын болжау
